@@ -16,5 +16,4 @@ install driver
 
 `https://dl.espressif.com/dl/package_esp32_index.json`
 
-![](https://prnt.sc/1a04qju)
 

@@ -12,6 +12,9 @@ connect usb-c...
 
 ### Step 2
 install driver
+**ESP32 Core**
 
 `https://dl.espressif.com/dl/package_esp32_index.json`
+
+![](https://prnt.sc/1a04qju)
 

@@ -1,3 +1,3 @@
-OBJEX Link is a modular IoT board. It is designed to develop IoT devices, which are easy to repair and reusable at the end of the device life cycle. The form factor of OBJEX Link is meant to fit several applications like(IoT button, security camera, motor driver, etc). With modules, the user can customize easily the hardware for your projects.
+OBJEX Link is a **modular** IoT board. It is designed to develop **IoT devices**, which are **easy** to **repair** and **reusable** at the end of the device life cycle. The form factor of OBJEX Link is meant to fit several applications like(IoT button, security camera, motor driver, etc). With modules, the user can customize easily the hardware for your projects.
 
 OBJEX Link v1.0 and v1.5 are based on ESP32-PICO-D4 microcontroller, to program the board you can use Arduino IDE, MicroPython, or other similar solutions.

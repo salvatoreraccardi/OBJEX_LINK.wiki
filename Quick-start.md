@@ -16,6 +16,6 @@ install driver
 
 `https://dl.espressif.com/dl/package_esp32_index.json`
 
-![](https://media.giphy.com/media/b3YFeWMqULGHC/giphy.gif)
+
 
 

@@ -1,2 +1,1 @@
-# Introduction OBJEX Link 
-
+This is the documentation for the OBJEX Link board. 

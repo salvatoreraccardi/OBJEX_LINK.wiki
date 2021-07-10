@@ -4,7 +4,21 @@
 
 ### **[Quick start](https://github.com/salvatoreraccardi/OBJEX_LINK/wiki/Quick-start)**
 
-Example
+### Block diagram
+
+# Modules
+
+## Prototyping
+* ### Socket
+* ### ProtoBoard
+
+# Sensors
+* ### HDC1080
+* ### MPU6050
+
+# Buttons
+* ### IoT button
+
 
 # Other
 

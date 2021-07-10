@@ -4,7 +4,9 @@
 
 ### **[Quick start](https://github.com/salvatoreraccardi/OBJEX_LINK/wiki/Quick-start)**
 
-### Block diagram
+### Pinout
+
+**Block diagram**
 
 # Modules
 

@@ -8,16 +8,16 @@
 
 # Modules
 
-## Prototyping
-* ### Socket
-* ### ProtoBoard
+### Prototyping
+* Socket
+* ProtoBoard
 
-# Sensors
-* ### HDC1080
-* ### MPU6050
+## Sensors
+* HDC1080
+* MPU6050
 
-# Buttons
-* ### IoT button
+## Buttons
+* IoT button
 
 
 # Other

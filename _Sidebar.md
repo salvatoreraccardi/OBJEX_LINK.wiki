@@ -8,4 +8,4 @@ Example
 
 # Other
 
-Troubleshooting
+[Troubleshooting](https://github.com/salvatoreraccardi/OBJEX_LINK/wiki/Troubleshooting)

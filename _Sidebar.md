@@ -4,7 +4,7 @@
 
 ### **[Quick start](https://github.com/salvatoreraccardi/OBJEX_LINK/wiki/Quick-start)**
 
-### Pinout
+### **[Pinout](https://github.com/salvatoreraccardi/OBJEX_LINK/wiki/Pinout)**
 
 **Block diagram**
 

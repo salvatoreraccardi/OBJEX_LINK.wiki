@@ -1,6 +1,6 @@
 # Overview
 
-**Quick start**
+**[Quick start](https://github.com/salvatoreraccardi/OBJEX_LINK/wiki/Quick-start)**
 
 Example
 

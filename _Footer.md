@@ -1,1 +1,1 @@
-test
+For info about the project: **info@salvatoreraccardi.com**

@@ -12,11 +12,11 @@
 * Socket
 * ProtoBoard
 
-## Sensors
+### Sensors
 * HDC1080
 * MPU6050
 
-## Buttons
+### Buttons
 * IoT button
 
 

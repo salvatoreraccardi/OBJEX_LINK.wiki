@@ -8,7 +8,7 @@ OBJEX Link consists of a **mainboard**(microcontroller + WiFi/Bluetooth) and **m
 
 They are the modules that allow OBJEX Link to detect temperature, control a motor, etc - (like Arduino shields but smaller and more compact). _The applications of OBJEX Link are so many, but obviously, they are limited by the number of modules available._ 
 
-**All modules are open source, so any user can develop their own module.** 
+**[All modules](https://github.com/salvatoreraccardi/OBJEX_LINK/tree/main/modules) are open source, so any user can develop their own module.** 
 
 The modules are connected with OBJEX Link through four low-profile **SlimStack connectors**. 
 

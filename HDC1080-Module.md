@@ -16,4 +16,4 @@ void loop() {
   Serial.print("C, RH=");
   Serial.print(hdc1080.readHumidity());
   Serial.println("%");
-}```
+} ```

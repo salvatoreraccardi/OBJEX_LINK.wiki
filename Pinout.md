@@ -1,1 +1,1 @@
-![](https://github.com/salvatoreraccardi/OBJEX_LINK/blob/main/dir/OBJEX_LINK-Rev1.5-brd.svg)
+![](https://github.com/salvatoreraccardi/OBJEX_LINK/blob/main/dir/pinout_1.png)

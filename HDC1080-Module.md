@@ -1,6 +1,6 @@
 Example
 
-```
+```C
 #include "ClosedCube_HDC1080.h"
 
 ClosedCube_HDC1080 hdc1080;

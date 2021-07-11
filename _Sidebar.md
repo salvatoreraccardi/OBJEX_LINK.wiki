@@ -4,9 +4,9 @@
 
 ### **[Quick start](https://github.com/salvatoreraccardi/OBJEX_LINK/wiki/Quick-start)**
 
-### **[Pinout](https://github.com/salvatoreraccardi/OBJEX_LINK/wiki/Pinout)**
+**[Pinout](https://github.com/salvatoreraccardi/OBJEX_LINK/wiki/Pinout)**
 
-**Block diagram**
+**[Block diagram](https://github.com/salvatoreraccardi/OBJEX_LINK/wiki/Block-diagram)**
 
 # Modules
 

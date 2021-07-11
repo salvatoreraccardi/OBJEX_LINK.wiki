@@ -1,6 +1,7 @@
 Example
 
-`#include "ClosedCube_HDC1080.h"
+```
+#include "ClosedCube_HDC1080.h"
 
 ClosedCube_HDC1080 hdc1080;
 
@@ -15,4 +16,4 @@ void loop() {
   Serial.print("C, RH=");
   Serial.print(hdc1080.readHumidity());
   Serial.println("%");
-}`
+}```

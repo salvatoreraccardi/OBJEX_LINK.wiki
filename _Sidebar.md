@@ -13,7 +13,7 @@
 * **Buttons**
   * IoT button
 * **Sensors**
-  * HDC1080
+  * [HDC1080](https://github.com/salvatoreraccardi/OBJEX_LINK/wiki/HDC1080-Module)
   * MPU6050
 * **Prototyping**
   * Socket

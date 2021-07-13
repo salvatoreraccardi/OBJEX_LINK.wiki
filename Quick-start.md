@@ -29,7 +29,19 @@ After installing the drivers for the serial bridge and the ESP32 Core, **connect
 ![](https://github.com/salvatoreraccardi/OBJEX_LINK/blob/main/dir/QuickStart/4.png)
 
 
+### Step 3
+**Now try to upload sketch/firmware, like this below!**
 
+```C
+void setup(){
+  Serial.begin(115200);
+}
+ 
+void loop(){
+  Serial.println("Hi, OBJEX Link!");
+  delay(1000);
+}
+```
 
 
 

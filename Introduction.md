@@ -15,4 +15,5 @@ The modules are connected with OBJEX Link through four low-profile **SlimStack c
 ![SlimStack connectors](https://github.com/salvatoreraccardi/OBJEX_LINK/blob/main/dir/3.jpg)
 
 ### Custom Socket 
+If you want to use OBJEX Link in your project without soldering the SlimStack connectors, you can use a custom socket (you can buy it).
 ![SlimStack connectors](https://github.com/salvatoreraccardi/OBJEX_LINK/blob/main/dir/2-2.jpg)

@@ -9,9 +9,9 @@
 ### Step 0
 **_Make sure all SlimStack connectors are clean!_**
 
-![](https://github.com/salvatoreraccardi/OBJEX_LINK/blob/main/dir/QuickStart/2.png)
-
 > **It is recommended that you use an ESD brush to clean the connectors.**
+
+![](https://github.com/salvatoreraccardi/OBJEX_LINK/blob/main/dir/QuickStart/2.png)
 
 ### Step 1
 **Before** connecting OBJEX Link to **your PC**, it is recommended to power the board with a smartphone power supply.
@@ -24,8 +24,8 @@ Once the board is powered up, the status LED will light up if there are no error
 
 
 ### Step 2
-install driver
-**ESP32 Core**
+1. After installing the drivers for the serial bridge [CP210X - Download](https://www.silabs.com/developers/usb-to-uart-bridge-vcp-drivers).
+2. [ESP32 Core - Download](https://github.com/espressif/arduino-esp32)
 
 `https://dl.espressif.com/dl/package_esp32_index.json`
 

@@ -11,7 +11,7 @@
 
 ![](https://github.com/salvatoreraccardi/OBJEX_LINK/blob/main/dir/QuickStart/2.png)
 
-> **It is recommended that you use an ESD brush or brush to clean the connectors.**
+> **It is recommended that you use an ESD brush to clean the connectors.**
 
 ### Step 2
 install driver

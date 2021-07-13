@@ -14,9 +14,14 @@
 > **It is recommended that you use an ESD brush to clean the connectors.**
 
 ### Step 1
-connect USB-C
+**Before** connecting OBJEX Link to **your PC**, it is recommended to power the board with a smartphone power supply.
 
 ![](https://github.com/salvatoreraccardi/OBJEX_LINK/blob/main/dir/QuickStart/1.png)
+
+Once the board is powered up, the status LED will light up if there are no errors or short circuits.
+
+![](https://github.com/salvatoreraccardi/OBJEX_LINK/blob/main/dir/QuickStart/3.png)
+
 
 ### Step 2
 install driver

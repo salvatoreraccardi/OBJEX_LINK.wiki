@@ -24,6 +24,9 @@ Once the board is powered up, the status LED will light up if there are no error
 
 
 ### Step 2
+After installing the drivers for the serial bridge and the ESP32 Core, **connect OBJEX Link** to your PC, **open the Arduino IDE** and **click on tools** to enter the parameters shown in the screenshot below.
+
+![](https://github.com/salvatoreraccardi/OBJEX_LINK/blob/main/dir/QuickStart/4.png)
 
 
 

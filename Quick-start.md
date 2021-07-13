@@ -13,6 +13,11 @@
 
 > **It is recommended that you use an ESD brush to clean the connectors.**
 
+### Step 1
+connect USB-C
+
+![](https://github.com/salvatoreraccardi/OBJEX_LINK/blob/main/dir/QuickStart/1.png)
+
 ### Step 2
 install driver
 **ESP32 Core**

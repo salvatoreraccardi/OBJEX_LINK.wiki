@@ -4,10 +4,14 @@
 3. CP210X Driver - [Download](https://www.silabs.com/developers/usb-to-uart-bridge-vcp-drivers)
 4. Arduino IDE or VisualStudio(PlatformIO) 
 5. ESP32 Core - [espressif repo](https://github.com/espressif/arduino-esp32)
-5. Li-Ion/Li-Polymer Battery
+6. Li-Ion/Li-Polymer Battery
 
-### Step 1
-connect usb-c...
+### Step 0
+**_Make sure all SlimStack connectors are clean!_**
+
+![](https://github.com/salvatoreraccardi/OBJEX_LINK/blob/main/dir/QuickStart/1.jpg)
+
+> **It is recommended that you use an ESD brush or brush to clean the connectors.**
 
 ### Step 2
 install driver

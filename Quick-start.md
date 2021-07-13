@@ -9,7 +9,7 @@
 ### Step 0
 **_Make sure all SlimStack connectors are clean!_**
 
-![](https://github.com/salvatoreraccardi/OBJEX_LINK/blob/main/dir/QuickStart/1.jpg)
+![](https://github.com/salvatoreraccardi/OBJEX_LINK/blob/main/dir/QuickStart/2.jpg)
 
 > **It is recommended that you use an ESD brush or brush to clean the connectors.**
 

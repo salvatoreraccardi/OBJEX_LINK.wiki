@@ -2,9 +2,8 @@
 1. OBJEX Link v1.5
 2. USB-C Cable
 3. CP210X Driver - [Download](https://www.silabs.com/developers/usb-to-uart-bridge-vcp-drivers)
-4. Arduino IDE or VisualStudio(PlatformIO) 
+4. Arduino IDE Or any other IDE like VisualStudio(PlatformIO) 
 5. ESP32 Core - [espressif repo](https://github.com/espressif/arduino-esp32) `https://dl.espressif.com/dl/package_esp32_index.json`
-6. Li-Ion/Li-Polymer Battery
 
 ### Step 0
 **_Make sure all SlimStack connectors are clean!_**
@@ -28,6 +27,9 @@ After installing the drivers for the serial bridge and the ESP32 Core, **connect
 
 ![](https://github.com/salvatoreraccardi/OBJEX_LINK/blob/main/dir/QuickStart/4.png)
 
+So, select the board "ESP32 Dev Module" (OBJEX Link is compatible with all boards in the ESP32 Core). And select the port(in this example **COM22**) to connect to OBJEX Link.
+
+![](https://github.com/salvatoreraccardi/OBJEX_LINK/blob/main/dir/QuickStart/11.png)
 
 ### Step 3
 **Now try to upload sketch/firmware, like this below!**

@@ -12,7 +12,7 @@ OBJEX Link consists of a **mainboard**(microcontroller + WiFi/Bluetooth) and **m
   * 2xM0(10x20mm)
   * 1xM1(20x20mm)
 - **Hardware**
-  * Microcontroller([ESP32-PICO-D4](https://github.com/salvatoreraccardi/OBJEX_LINK/blob/main/Docs/esp32-pico-d4_datasheet.pdf))
+  * Microcontroller(ESP32-PICO-D4)
   * Antenna 2.4GHz(WiFi and Bluetooth)
   * Serial bridge(CP210x)
   * Battery manager(MCP73833T)

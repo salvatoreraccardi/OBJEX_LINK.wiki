@@ -4,6 +4,27 @@ OBJEX Link consists of a **mainboard**(microcontroller + WiFi/Bluetooth) and **m
 
 ![](https://github.com/salvatoreraccardi/OBJEX_LINK/blob/main/dir/blockdiagram/1.png)
 
+## OBJEX Link Rev1.5
+
+**Features:**
+- **Size:** 24.1x24.1mm
+- **Compatible modules** 
+  * 2xM0(10x20mm)
+  * 1xM1(20x20mm)
+- **Hardware**
+  * Microcontroller([ESP32-PICO-D4](https://github.com/salvatoreraccardi/OBJEX_LINK/blob/main/Docs/esp32-pico-d4_datasheet.pdf))
+  * Antenna 2.4GHz(WiFi and Bluetooth)
+  * Serial bridge(CP210x)
+  * Battery manager(MCP73833T)
+  * LDO(5V To 3V3 - MAX 1.5A)
+  * Slimstack connectors x4
+  * ESD Protection(VBUS, D+, and D-)
+  * USB-C Type 2.0
+  * RGB Led(WS2812-2020)
+  * Battery LVL sens(Resistors)
+  * USB-C status(Resistors)
+
+
 ### Modules
 
 **Modules are an essential element of OBJEX Link.** They are the modules that allow OBJEX Link to detect temperature, control a motor, etc - (like Arduino shields but smaller and more compact).

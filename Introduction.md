@@ -8,6 +8,15 @@ OBJEX Link consists of a **mainboard**(microcontroller + WiFi/Bluetooth) and **m
 
 **Modules are an essential element of OBJEX Link.** They are the modules that allow OBJEX Link to detect temperature, control a motor, etc - (like Arduino shields but smaller and more compact).
 
+**Types of modules**
+
+There are several form formats to ensure maximum customization.
+
+| Type | Description     | Size    | PCB thickness | Connector | Connector Type | 3V3 | 5V | A |
+|------|-----------------|---------|---------------|-----------|----------------|-----|----|---|
+| M0   | Standard Module | 10x20mm | 0.8mm         | 2         |  BM28B0              |  ✓   |  ✓  | 5 |
+| M1   | Standard Module | 20x20mm | 0.8mm         | 4         |  BM28B0              |  ✓   |  ✓  | 5 |
+
 ![SlimStack connectors](https://github.com/salvatoreraccardi/OBJEX_LINK/blob/main/dir/2-1.png)
 
  _The applications of OBJEX Link are so many, but obviously, they are limited by the number of modules available._ 

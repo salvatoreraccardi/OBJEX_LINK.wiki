@@ -22,6 +22,6 @@
 
 # Other
 
-[Battery-Fast Charge](https://github.com/salvatoreraccardi/OBJEX_LINK/wiki/Troubleshooting)
+[Fast Charge  Mode](https://github.com/salvatoreraccardi/OBJEX_LINK/wiki/Fast-Charge-Mode)
 
 [Troubleshooting](https://github.com/salvatoreraccardi/OBJEX_LINK/wiki/Troubleshooting)

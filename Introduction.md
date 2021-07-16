@@ -12,7 +12,7 @@ OBJEX Link consists of a **mainboard**(microcontroller + WiFi/Bluetooth) and **m
 
  _The applications of OBJEX Link are so many, but obviously, they are limited by the number of modules available._ 
 
-**[All modules](https://github.com/salvatoreraccardi/OBJEX_LINK/tree/main/modules) are open source, so any user can develop their own module.** 
+**[All modules](https://github.com/salvatoreraccardi/OBJEX_LINK/tree/main/modules) are open source, so any user can develop their own module.** If you want to develop your first module [click here](https://github.com/salvatoreraccardi/OBJEX_LINK/tree/main/kicad_library) to download the connector library.
 
 ### SlimStack connectors
 

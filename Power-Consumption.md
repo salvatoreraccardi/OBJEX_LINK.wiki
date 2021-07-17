@@ -6,7 +6,9 @@
 
 ***
 
-**Note:**
+**Note: _The type of module installed will affect power consumption._**
+
+**Example:**
 
 Deep-Sleep Mode(without module) = ~4.3mA
 

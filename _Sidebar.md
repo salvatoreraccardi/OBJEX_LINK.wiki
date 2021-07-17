@@ -22,8 +22,8 @@
 
 # Other
 
-[Fast Charge  Mode](https://github.com/salvatoreraccardi/OBJEX_LINK/wiki/Fast-Charge-Mode)
+[Fast Charge Mode](https://github.com/salvatoreraccardi/OBJEX_LINK/wiki/Fast-Charge-Mode)
 
-[Deep-Sleep Mode](https://github.com/salvatoreraccardi/OBJEX_LINK/wiki/Deep-Sleep-Mode)
+[Power Consumption](https://github.com/salvatoreraccardi/OBJEX_LINK/wiki/Deep-Sleep-Mode)
 
 [Troubleshooting](https://github.com/salvatoreraccardi/OBJEX_LINK/wiki/Troubleshooting)

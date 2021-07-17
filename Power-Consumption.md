@@ -1,4 +1,4 @@
-
+All the data below have been obtained as a result of tests and online research.
 
 
 ![](https://github.com/salvatoreraccardi/OBJEX_LINK/blob/main/dir/PowerConsumpition.png)

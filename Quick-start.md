@@ -58,9 +58,16 @@ Mounting/Dismounting a module is very simple. As written in the introduction the
 | M0   | 10x20mm | 2         |
 | M1   | 20x20mm | 4         |
 
+### Before mounting a module follow the direction of the arrows!
+
+![](https://github.com/salvatoreraccardi/OBJEX_LINK/blob/main/dir/QuickStart/12.png)
+
 Both types of modules mount/dismount the same way, here is an **example with an M1 module**.
+
+### Mount
 ![](https://i.giphy.com/media/YCuU0DoGvXD5MEiida/giphy.webp)
 
+### Dismounting
 ![](https://media.giphy.com/media/b5RAIw3CRlflxkiorz/giphy.gif)
 
 ![](https://github.com/salvatoreraccardi/OBJEX_LINK/blob/main/dir/QuickStart/5.png)

@@ -44,7 +44,8 @@ void loop(){
   delay(1000);
 }
 ```
-
+After uploading the test firmware, open the console and if everything is working properly you should see the following message "Hi, OBJEX Link!
+If you have any problems check out the [**troubleshooting**](https://github.com/salvatoreraccardi/OBJEX_LINK/wiki/Troubleshooting) guide.
 
 ***
 

@@ -70,9 +70,11 @@ Both types of modules mount/dismount the same way, here is an **example with an 
 ### Dismounting
 ![](https://media.giphy.com/media/b5RAIw3CRlflxkiorz/giphy.gif)
 
-![](https://github.com/salvatoreraccardi/OBJEX_LINK/blob/main/dir/QuickStart/5.png)
-![](https://github.com/salvatoreraccardi/OBJEX_LINK/blob/main/dir/QuickStart/6.png)
+The module has been **installed correctly**, it's time to try it out!
+
 ![](https://github.com/salvatoreraccardi/OBJEX_LINK/blob/main/dir/QuickStart/7.png)
+
+
 ![](https://github.com/salvatoreraccardi/OBJEX_LINK/blob/main/dir/QuickStart/8.png)
 ![](https://github.com/salvatoreraccardi/OBJEX_LINK/blob/main/dir/QuickStart/9.png)
 ![](https://github.com/salvatoreraccardi/OBJEX_LINK/blob/main/dir/QuickStart/10.png)

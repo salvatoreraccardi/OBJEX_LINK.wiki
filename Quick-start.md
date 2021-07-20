@@ -61,6 +61,7 @@ Mounting/Dismounting a module is very simple. As written in the introduction the
 Both types of modules mount/dismount the same way, here is an **example with an M1 module**.
 ![](https://i.giphy.com/media/YCuU0DoGvXD5MEiida/giphy.webp)
 
+![](https://media.giphy.com/media/b5RAIw3CRlflxkiorz/giphy.gif)
 
 ![](https://github.com/salvatoreraccardi/OBJEX_LINK/blob/main/dir/QuickStart/5.png)
 ![](https://github.com/salvatoreraccardi/OBJEX_LINK/blob/main/dir/QuickStart/6.png)

@@ -51,12 +51,14 @@ If you have any **problems** check out the [**troubleshooting**](https://github.
 ***
 
 ### Module Mounting/Dismounting
-Mounting/Dismounting a module is very simple. As written in the introduction there are two types of modules M0 and M1 that are differentiated by their size and the number of SlimStack connectors.
+Mounting/Dismounting a module is very simple. As written in the introduction there are two types of modules **M0** and **M1** that are differentiated by their size and the number of SlimStack connectors.
 
 | Type | Size    | Connector |
 |------|-----------------|---------|
 | M0   | 10x20mm | 2         |
 | M1   | 20x20mm | 4         |
+
+Both types of modules mount/dismount the same way, here is an **example with an M1 module**.
 
 ![](https://github.com/salvatoreraccardi/OBJEX_LINK/blob/main/dir/QuickStart/5.png)
 ![](https://github.com/salvatoreraccardi/OBJEX_LINK/blob/main/dir/QuickStart/6.png)

@@ -6,7 +6,7 @@
 5. ESP32 Core - [espressif repo](https://github.com/espressif/arduino-esp32) `https://dl.espressif.com/dl/package_esp32_index.json`
 
 ### Step 0
-**_Make sure all SlimStack connectors are clean!_**
+**_Make sure all SlimStack connectors are clean!_** It is important that all SlimStack connectors in the bottom layer are clean to prevent board malfunctions/short circuits.
 
 > **It is recommended that you use an ESD brush to clean the connectors.**
 

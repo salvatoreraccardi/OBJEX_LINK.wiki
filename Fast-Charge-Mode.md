@@ -10,4 +10,10 @@ _Ireg = milliampere_
 
 **OBJEX Link rev1.5 ->** _Rprog = 10K_
 
+***
+
+**If you want you can change the resistor to set the output current.**
+
+![](https://github.com/salvatoreraccardi/OBJEX_LINK/blob/main/dir/rprog.png)
+
 [Datasheet](https://datasheet.lcsc.com/lcsc/2107141644_Microchip-Tech-MCP73833T-AMI-MF_C340160.pdf)

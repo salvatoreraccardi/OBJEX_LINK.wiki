@@ -2,7 +2,7 @@
 1. OBJEX Link v1.5
 2. USB-C Cable
 3. CP210X Driver - [Download](https://www.silabs.com/developers/usb-to-uart-bridge-vcp-drivers)
-4. Arduino IDE Or any other IDE like VisualStudio(PlatformIO) 
+4. Arduino IDE or any other IDE like VisualStudio(PlatformIO) 
 5. ESP32 Core - [espressif repo](https://github.com/espressif/arduino-esp32) `https://dl.espressif.com/dl/package_esp32_index.json`
 
 ### Step 0
@@ -13,7 +13,7 @@
 ![](https://github.com/salvatoreraccardi/OBJEX_LINK/blob/main/dir/QuickStart/2.png)
 
 ### Step 1
-**Before** connecting OBJEX Link to **your PC**, it is recommended to power the board with a smartphone power supply.
+**Before** connecting OBJEX Link to **your PC**, it is recommended to power the board with a smartphone power supply(5V).
 
 ![](https://github.com/salvatoreraccardi/OBJEX_LINK/blob/main/dir/QuickStart/1.png)
 

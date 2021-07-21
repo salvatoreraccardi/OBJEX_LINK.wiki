@@ -17,7 +17,7 @@
   * [MPU6050](https://github.com/salvatoreraccardi/OBJEX_LINK/wiki/MPU6050-Module)
 * **Prototyping**
   * Socket
-  * ProtoBoard
+  * [ProtoBoard](https://github.com/salvatoreraccardi/OBJEX_LINK/wiki/ProtoBoard)
 
 
 # Other

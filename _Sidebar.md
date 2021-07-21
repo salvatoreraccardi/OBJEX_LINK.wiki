@@ -19,7 +19,6 @@
   * Socket
   * [ProtoBoard](https://github.com/salvatoreraccardi/OBJEX_LINK/wiki/ProtoBoard)
 
-
 # Other
 
 [Fast Charge Mode](https://github.com/salvatoreraccardi/OBJEX_LINK/wiki/Fast-Charge-Mode)

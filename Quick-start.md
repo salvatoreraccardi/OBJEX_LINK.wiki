@@ -67,12 +67,12 @@ Both types of modules mount/dismount the same way, here is an **example with an 
 ### Mount
 ![](https://i.giphy.com/media/YCuU0DoGvXD5MEiida/giphy.webp)
 
-### Dismounting
-![](https://media.giphy.com/media/b5RAIw3CRlflxkiorz/giphy.gif)
-
 The module has been **installed correctly**, it's time to try it out!
 
 ![](https://github.com/salvatoreraccardi/OBJEX_LINK/blob/main/dir/QuickStart/8.png)
+
+### Dismounting
+![](https://media.giphy.com/media/b5RAIw3CRlflxkiorz/giphy.gif)
 
 ***
 

@@ -4,11 +4,11 @@
 ### Type B
 ![](https://github.com/salvatoreraccardi/OBJEX_LINK/blob/main/dir/modules/IoT_btn_rgb-2.png)
 
-### pinout(type A/B)
+**pinout(type A/B)**
 
-**Button pin = GPIO15**
+_Button pin_ = GPIO15
 
-**LEDs RGB Data = GPIO23**
+_LEDs RGB Data_ = GPIO23
 
 Example 1: IoT Button + deep sleep mode
 

@@ -1,5 +1,6 @@
 ![](https://github.com/salvatoreraccardi/OBJEX_LINK/blob/main/dir/modules/MPU6050_1.0.png)
 Gyroscope module - [MPU6050 Datasheet](https://invensense.tdk.com/wp-content/uploads/2015/02/MPU-6000-Datasheet1.pdf)
+
 Example
 
 ```C

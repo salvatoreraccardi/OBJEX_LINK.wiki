@@ -10,6 +10,8 @@ _Button pin_ = GPIO15
 
 _LEDs RGB Data_ = GPIO23
 
+***
+
 Example 1: IoT Button + deep sleep mode
 
 ```C

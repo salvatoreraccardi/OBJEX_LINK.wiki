@@ -7,6 +7,7 @@
 ### pinout(type A/B)
 
 **Button pin = GPIO15**
+
 **LEDs RGB Data = GPIO23**
 
 Example 1: IoT Button + deep sleep mode

@@ -1,7 +1,7 @@
 All data below have been obtained as a result of tests and online research. **OBJEX Link rev1.5** is not the final version, future versions will most likely improve the performance of the board.
 
 
-![](https://github.com/salvatoreraccardi/OBJEX_LINK/blob/main/dir/PowerConsumpition.png)
+![](https://github.com/salvatoreraccardi/OBJEX_LINK/blob/main/dir/graph-pwr_consumpition.png)
 
 
 ***

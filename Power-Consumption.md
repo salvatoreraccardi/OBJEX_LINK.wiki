@@ -10,6 +10,6 @@ All data below have been obtained as a result of tests and online research. **OB
 
 **Example:**
 
-Deep-Sleep Mode(without module) = ~4.3mA
+Deep-Sleep Mode(without module) = ~1.1mA
 
-Deep-Sleep Mode(with IoT button-RGB) = ~6mA
+Deep-Sleep Mode(with IoT button-RGB) = ~2.5mA

@@ -25,4 +25,6 @@
 
 [Power Consumption](https://github.com/salvatoreraccardi/OBJEX_LINK/wiki/Power-Consumption)
 
+[MicroPython](https://github.com/salvatoreraccardi/OBJEX_LINK/wiki/MicroPython)
+
 [Troubleshooting](https://github.com/salvatoreraccardi/OBJEX_LINK/wiki/Troubleshooting)

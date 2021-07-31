@@ -19,7 +19,7 @@
   * [FLEX M0 60mmm](https://github.com/salvatoreraccardi/OBJEX_LINK/wiki/OBJEX-FLEX)
   * [Battery cable]()
 * **Prototyping**
-  * Socket
+  * [Socket](https://github.com/salvatoreraccardi/OBJEX_LINK/wiki/Socket)
   * [ProtoBoard](https://github.com/salvatoreraccardi/OBJEX_LINK/wiki/ProtoBoard)
 
 # Other

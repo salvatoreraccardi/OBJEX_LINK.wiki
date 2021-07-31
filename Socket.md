@@ -1,0 +1,1 @@
+This custom socket is designed to be easily installed in your PCB without soldering the tiny Slimstack connectors.

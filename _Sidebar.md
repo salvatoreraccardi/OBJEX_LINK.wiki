@@ -16,8 +16,8 @@
   * [HDC1080](https://github.com/salvatoreraccardi/OBJEX_LINK/wiki/HDC1080-Module)
   * [MPU6050](https://github.com/salvatoreraccardi/OBJEX_LINK/wiki/MPU6050-Module)
 * **Cables**
-  * [FLEX M0 60mmm](https://github.com/salvatoreraccardi/OBJEX_LINK/wiki/FlexM060mm)
-  * [Battery cable](https://github.com/salvatoreraccardi/OBJEX_LINK/wiki/batterycable)
+  * [FLEX M0 60mmm](https://github.com/salvatoreraccardi/OBJEX_LINK/wiki/OBJEX-FLEX)
+  * [Battery cable]()
 * **Prototyping**
   * Socket
   * [ProtoBoard](https://github.com/salvatoreraccardi/OBJEX_LINK/wiki/ProtoBoard)

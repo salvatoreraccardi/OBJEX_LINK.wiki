@@ -17,7 +17,7 @@
   * [MPU6050](https://github.com/salvatoreraccardi/OBJEX_LINK/wiki/MPU6050-Module)
 * **Cables**
   * [FLEX M0 60mmm](https://github.com/salvatoreraccardi/OBJEX_LINK/wiki/OBJEX-FLEX)
-  * [Battery cable]()
+  * [Battery cable](https://github.com/salvatoreraccardi/OBJEX_LINK/wiki/Battery-cable)
 * **Prototyping**
   * [Socket](https://github.com/salvatoreraccardi/OBJEX_LINK/wiki/Socket)
   * [ProtoBoard](https://github.com/salvatoreraccardi/OBJEX_LINK/wiki/ProtoBoard)

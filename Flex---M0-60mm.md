@@ -1,0 +1,1 @@
+flexible cable with slimstack connectors

@@ -31,7 +31,7 @@
 | SIO2 | X   | X     | SPI   |
 | SIO1 | X   | X     | SPI   |
 | SIO0 | X   | X     | SPI   |
-| GPIO9| YES   | YES    |SPI|
+| GPIO9| X   | X    |SPI|
 
 
 

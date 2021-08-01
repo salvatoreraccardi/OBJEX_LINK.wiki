@@ -1,3 +1,8 @@
+## Factory reset ESP32
+
+```
+esptool.py --chip esp32 --port COMx erase_flash
+```
 ## A fatal error occurred: MD5 of file does not match data in flash!
 
 Use esptool.py to fix the problem. Be very careful when using the following command.

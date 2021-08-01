@@ -16,6 +16,8 @@
 | GPIO25 | YES   | YES    |                         |
 | GPIO16 | X   | X   | RESERVED: Always high   |
 | GPIO13 | YES   | YES    |                         |
+| GPIO21-SDA | YES   | YES    |                         |
+| GPIO22-SCL| YES   | YES    |                         |
 
 
 

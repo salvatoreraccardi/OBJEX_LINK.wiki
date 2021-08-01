@@ -5,19 +5,38 @@
 
 | GPIO   | Input | Output | Notes                   |
 |--------|-------|--------|-------------------------|
-| GPIO34 | X   | X    | RESERVED: Battery level |
-| GPIO35 | X   | X     | RESERVED: USB Status    |
+| GPIO5| YES   | YES    |outputs PWM signal at boot|
+| GPIO4| YES   | YES    |                          |
+| GPIO12 | YES   | YES    |boot fail if pulled high|
+| GPIO13 | YES   | YES    |                        |
+| GPIO14 | YES   | YES    |outputs PWM signal at boot|
+| GPIO15 | YES   | YES    |outputs PWM signal at boot|
+| GPIO16 | X   | X   | RESERVED: Always high   |
+| GPIO18| YES   | YES    |                         |
+| GPIO19| YES   | YES    |                         |
+| GPIO21| YES   | YES    | SDA                     |
+| GPIO22| YES   | YES    | SCL                     |
 | GPIO23 | X   | X   | RESERVED: RGB IN        |
+| GPIO25 | YES   | YES    |                         |
+| GPIO26 | YES   | YES    |                         |
+| GPIO27 | YES   | YES    |                         |
 | GPIO32 | YES   | YES    |                         |
 | GPIO33 | YES   | YES    |                         |
-| GPIO27 | YES   | YES    |                         |
-| GPIO14 | YES   | YES    |outputs PWM signal at boot|
-| GPIO12 | YES   | YES    |boot fail if pulled high|
-| GPIO25 | YES   | YES    |                         |
-| GPIO16 | X   | X   | RESERVED: Always high   |
-| GPIO13 | YES   | YES    |                         |
-| GPIO21-SDA | YES   | YES    |                         |
-| GPIO22-SCL| YES   | YES    |                         |
+| GPIO34 | X   | X    | RESERVED: Battery level |
+| GPIO35 | X   | X     | RESERVED: USB Status    |
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

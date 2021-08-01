@@ -1,7 +1,7 @@
 ### Top Layer
 ![](https://github.com/salvatoreraccardi/OBJEX_LINK/blob/main/dir/pinout_1.png)
 
-**Board pinout**
+**Board pinout(Slimstack connectors)**
 
 | GPIO   | Input | Output | Notes                   |
 |--------|-------|--------|-------------------------|
@@ -24,6 +24,17 @@
 | GPIO33 | YES   | YES    |                         |
 | GPIO34 | X   | X    | RESERVED: Battery level |
 | GPIO35 | X   | X     | RESERVED: USB Status    |
+| RTS | X   | X     | ESP32 RESET    |
+| PSRAM_CS | X   | X     | SD_DATA_3    |
+| SCLK | X   | X     | SPI   |
+| SIO3 | X   | X     | SPI   |
+| SIO2 | X   | X     | SPI   |
+| SIO1 | X   | X     | SPI   |
+| SIO0 | X   | X     | SPI   |
+
+
+
+
 
 
 

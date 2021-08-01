@@ -5,8 +5,8 @@
 
 | GPIO   | Input | Output | Notes                   |
 |--------|-------|--------|-------------------------|
-| GPIO5| YES   | YES    |outputs PWM signal at boot|
 | GPIO4| YES   | YES    |                          |
+| GPIO5| YES   | YES    |outputs PWM signal at boot|
 | GPIO12 | YES   | YES    |boot fail if pulled high|
 | GPIO13 | YES   | YES    |                        |
 | GPIO14 | YES   | YES    |outputs PWM signal at boot|
@@ -31,6 +31,8 @@
 | SIO2 | X   | X     | SPI   |
 | SIO1 | X   | X     | SPI   |
 | SIO0 | X   | X     | SPI   |
+| GPIO9| YES   | YES    |SPI|
+
 
 
 

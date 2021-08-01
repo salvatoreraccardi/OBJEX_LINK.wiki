@@ -8,6 +8,15 @@
 | GPIO34 | YES   | NO     | RESERVED: Battery level |
 | GPIO35 | YES   | NO     | RESERVED: USB Status    |
 | GPIO23 | YES   | YES    | RESERVED: RGB IN        |
+| GPIO32 | YES   | YES    |                         |
+| GPIO33 | YES   | YES    |                         |
+| GPIO27 | YES   | YES    |                         |
+| GPIO14 | YES   | YES    |outputs PWM signal at boot|
+| GPIO12 | YES   | YES    |boot fail if pulled high|
+| GPIO25 | YES   | YES    |                         |
+| GPIO16 | YES   | YES    | RESERVED: Always high   |
+| GPIO13 | YES   | YES    |                         |
+
 
 
 ***

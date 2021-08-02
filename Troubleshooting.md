@@ -12,3 +12,9 @@ python esptool.py --port <YOUR PORT> write_flash_status --non-volatile 0
 ```
 
 Disconnect the board from the USB cable and then reconnect it. Now try to load a new firmware.
+
+## COM Port not found
+
+If you connect the ESP32 card to your computer, but cannot find the ESP32 port. Check if you have installed the [driver](https://www.silabs.com/developers/usb-to-uart-bridge-vcp-drivers) correctly. If you have already installed the drivers, there may be a short circuit.
+
+**In this case disconnect all modules including the battery if present and then try to reconnect OBJEX Link to your computer.**

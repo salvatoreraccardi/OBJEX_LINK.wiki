@@ -33,30 +33,7 @@
 | SIO0 | X   | X     | SPI   |
 | GPIO9| X   | X    |SPI|
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 ***
-
-### Battery connector
-![](https://github.com/salvatoreraccardi/OBJEX_LINK/blob/main/dir/pinout_2.png)
 
 ### Bottom Layer
 ![](https://github.com/salvatoreraccardi/OBJEX_LINK/blob/main/dir/pinout_3.png)

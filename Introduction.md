@@ -58,5 +58,6 @@ Slimstack connectors are not easy to be soldered, and you need specific equipmen
 You can implement OBJEX Link easily in your projects, you just need to [Download](https://github.com/salvatoreraccardi/OBJEX_LINK/blob/main/kicad_library/OBJEX_LINK-SOCKET.kicad_mod) the socket footprint. 
 
 
-### Flexible cables
+## Flexible cables
 ![](https://github.com/salvatoreraccardi/OBJEX_LINK/blob/main/dir/Flex_1.png)
+![](https://github.com/salvatoreraccardi/OBJEX_LINK/blob/main/dir/Flex_3.png)

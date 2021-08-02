@@ -59,5 +59,7 @@ You can implement OBJEX Link easily in your projects, you just need to [Download
 
 
 ## Flexible cables
+If you've ever opened a smartphone or any smart device you've surely noticed the presence of flexible PCBs to connect PCBs or circuit elements. With these flexible PCBs, it is possible to make the design of the device as compact as possible.
 ![](https://github.com/salvatoreraccardi/OBJEX_LINK/blob/main/dir/Flex_1.png)
+Flexible cables give you the opportunity to make the modules versatile and most importantly to fit the type of design or the final application of the designed device.
 ![](https://github.com/salvatoreraccardi/OBJEX_LINK/blob/main/dir/Flex_3.png)

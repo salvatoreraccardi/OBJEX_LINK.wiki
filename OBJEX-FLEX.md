@@ -1,8 +1,11 @@
 ![](https://github.com/salvatoreraccardi/OBJEX_LINK/blob/main/dir/Flex_1.png)
 
-flexible cable with slimstack connectors
+Flexible cables give you the opportunity to make the modules versatile and most importantly to fit the type of design or the final application of the designed device. The flexible cables are installed in the same way as the M0 modules, respecting the direction of the arrow and the coupling of the connectors.
 
+Examples of use:
 ![](https://github.com/salvatoreraccardi/OBJEX_LINK/blob/main/dir/Flex_2.png)
+It is possible to use them with a temperature sensor, so the detected temperature will not be affected by overheating of the ESP32 or the charging circuit.
+
 ![](https://github.com/salvatoreraccardi/OBJEX_LINK/blob/main/dir/Flex_3.png)
 ![](https://github.com/salvatoreraccardi/OBJEX_LINK/blob/main/dir/Flex_4.png)
 ![](https://github.com/salvatoreraccardi/OBJEX_LINK/blob/main/dir/Flex_5.png)

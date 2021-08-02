@@ -2,6 +2,12 @@
 
 Flexible cables give you the opportunity to make the modules versatile and most importantly to fit the type of design or the final application of the designed device. The flexible cables are installed in the same way as the M0 modules, respecting the direction of the arrow and the coupling of the connectors.
 
+### Cables are very flexible and durable
+
+![](https://github.com/salvatoreraccardi/OBJEX_LINK/blob/main/dir/Flex_4.png)
+
+![](https://github.com/salvatoreraccardi/OBJEX_LINK/blob/main/dir/Flex_5.png)
+
 
 ###  Example 1: HDC1080 + OBJEX Flex
 
@@ -14,8 +20,3 @@ It is possible to use them with a temperature sensor, so the detected temperatur
 ![](https://github.com/salvatoreraccardi/OBJEX_LINK/blob/main/dir/Flex_3.png)
 
 
-***
-
-
-![](https://github.com/salvatoreraccardi/OBJEX_LINK/blob/main/dir/Flex_4.png)
-![](https://github.com/salvatoreraccardi/OBJEX_LINK/blob/main/dir/Flex_5.png)

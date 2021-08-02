@@ -40,9 +40,9 @@ There are currently two module formats to ensure maximum customization.
 
 ![SlimStack connectors](https://github.com/salvatoreraccardi/OBJEX_LINK/blob/main/dir/2-1.png)
 
- _The applications of OBJEX Link are so many, but obviously, they are limited by the number of modules available._ If you need very compact and reliable hardware for your IoT devices, OBJEX Link is the best choice.
-
 **[All modules](https://github.com/salvatoreraccardi/OBJEX_LINK/tree/main/modules) are open source, so any user can develop their own module.** If you want to develop your first module [click here](https://github.com/salvatoreraccardi/OBJEX_LINK/tree/main/kicad_library) to download the connector library.
+
+ _The applications of OBJEX Link are so many, but obviously, they are limited by the number of modules available._ If you need very compact and reliable hardware for your IoT devices, OBJEX Link is the best choice.
 
 ## SlimStack connectors
 

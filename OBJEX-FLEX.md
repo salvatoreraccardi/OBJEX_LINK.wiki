@@ -1,8 +1,8 @@
 ![](https://github.com/salvatoreraccardi/OBJEX_LINK/blob/main/dir/Flex_1.png)
 
-Flexible cables give you the opportunity to make the modules versatile and most importantly to fit the type of design or the final application of the designed device. The flexible cables are installed in the same way as the M0 modules, respecting the direction of the arrow and the coupling of the connectors.
+**OBJEX Flex** gives you the opportunity to make the modules versatile and most importantly to fit the type of design or the final application of the designed device. _The flexible cables are installed in the same way as the M0 modules, respecting the direction of the arrow and the coupling of the connectors._
 
-### Cables are very flexible and durable
+### OBJEX Flex are very flexible and durable
 
 ![](https://github.com/salvatoreraccardi/OBJEX_LINK/blob/main/dir/Flex_4.png)
 

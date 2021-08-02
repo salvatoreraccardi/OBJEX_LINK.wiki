@@ -31,7 +31,7 @@ OBJEX Link consists of a **mainboard**(microcontroller + WiFi/Bluetooth) and **m
 
 **Types of modules**
 
-There are several form formats to ensure maximum customization.
+There are currently two module formats to ensure maximum customization.
 
 | Type | Description     | Size    | PCB thickness | Connector | Connector Type | 3V3 | 5V | A |
 |------|-----------------|---------|---------------|-----------|----------------|-----|----|---|

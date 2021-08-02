@@ -46,12 +46,17 @@ There are several form formats to ensure maximum customization.
 
 ## SlimStack connectors
 
-The modules are connected with OBJEX Link through four low-profile **SlimStack connectors**. 
+The modules are connected with OBJEX Link through four low-profile **SlimStack connectors**. These low-profile connectors allow for maximum board compactness, in this way, you can use OBJEX Link for tiny devices.
 
 ![SlimStack connectors](https://github.com/salvatoreraccardi/OBJEX_LINK/blob/main/dir/3.jpg)
 
-## Custom Socket 
-
-If you want to use OBJEX Link in your project without soldering the SlimStack connectors, you can use a custom socket (you can buy it).
+## Socket 
+Slimstack connectors are not easy to be soldered, and you need specific equipment to do so. If you want to use OBJEX Link in your project without soldering the SlimStack connectors, you can use a custom socket (you can buy it).
 
 ![SlimStack connectors](https://github.com/salvatoreraccardi/OBJEX_LINK/blob/main/dir/socket_1.png)
+
+You can implement OBJEX Link easily in your projects, you just need to [Download](https://github.com/salvatoreraccardi/OBJEX_LINK/blob/main/kicad_library/OBJEX_LINK-SOCKET.kicad_mod) the socket footprint. 
+
+
+### Flexible cables
+![](https://github.com/salvatoreraccardi/OBJEX_LINK/blob/main/dir/Flex_1.png)

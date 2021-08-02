@@ -62,7 +62,7 @@ Mounting/Dismounting a module is very simple. As written in the introduction the
 
 ![](https://github.com/salvatoreraccardi/OBJEX_LINK/blob/main/dir/QuickStart/12.png)
 
-Both types of modules mount/dismount the same way, here is an **example with an M1 module**.
+Both types of modules mount/dismount the same way, here is an **example with an M1 module** - The same method applies to flexible cables.
 
 ### Mount
 ![](https://i.giphy.com/media/YCuU0DoGvXD5MEiida/giphy.webp)

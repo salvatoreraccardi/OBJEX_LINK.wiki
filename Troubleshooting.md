@@ -23,3 +23,11 @@ If you connect the ESP32 card to your computer, but cannot find the ESP32 port. 
 
 Flexible PCBs and SlimStack connectors are very sensitive to sudden changes in temperature and humidity. <br />
 Usually, you can solve the problem of unstable connections by **unplugging OBJEX Flex** and **cleaning the contacts** of the cable and modules/OBJEX Link.
+
+## IoT Button - ESP32 interrupt without pressing the button
+
+Here are some ways to solve the problem:
+
+1. Clean the SlimStack connectors of the module and the board.
+2. Do not touch the solder joints.
+3. Unplug USB-C and power the board with a battery.

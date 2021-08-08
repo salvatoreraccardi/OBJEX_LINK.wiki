@@ -31,3 +31,5 @@ Here are some ways to solve the problem:
 1. Clean the SlimStack connectors of the module and the board.
 2. Do not touch the solder joints.
 3. Unplug USB-C and power the board with a battery.
+
+> NOTE: For proper use of IoT Button type A/B modules, it is recommended that you do not touch the solder joints with your hands or any conductive surface. Also, when using OBJEX Flex, it is recommended not to flex the cables when the board running.

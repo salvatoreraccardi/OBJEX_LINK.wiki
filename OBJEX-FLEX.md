@@ -10,7 +10,10 @@ OBJEX Flex is very reliable but you have to be very careful while using them, be
 2. When unmounting follow the same method as indicated for M0 modules, so never try to forcibly pull OBJEX Flex from the modules or OBJEX Link.
 3. Use OBJEX Flex in environments that are not too hot and humid, and avoid sudden changes in temperature and humidity.
 
-> **Note:** OBJEX Flex M0 60mm is intended to be used inside a device. 
+> **Note:** OBJEX Flex M0 60mm is intended to be used inside a device.
+
+> **NOTE:** When using OBJEX Flex, it is recommended not to flex the cables when the board running.
+ 
 
 ![](https://github.com/salvatoreraccardi/OBJEX_LINK/blob/main/dir/Flex_4.png)
 

@@ -2,6 +2,8 @@
 
 The [HDC1080](https://www.ti.com/lit/ds/symlink/hdc1080.pdf?ts=1626933990758&ref_url=https%253A%252F%252Fwww.google.com%252F) is a digital humidity sensor with an integrated temperature sensor that provides excellent measurement accuracy at very low power. With this module, you can make a weather station for your home.
 
+> NOTE: When using HDC1080 and OBJEX Flex, it is recommended not to flex the cables when the board running.
+
 Example
 
 ```C

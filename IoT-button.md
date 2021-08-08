@@ -10,6 +10,11 @@ _Button pin_ = GPIO15
 
 _LEDs RGB Data_ = GPIO23
 
+
+***
+
+> NOTE: For proper use of IoT Button type A/B modules, it is recommended that you do not touch the solder joints with your hands or any conductive surface. Also, when using OBJEX Flex, it is recommended not to flex the cables when the board running.
+
 ***
 
 Example 1: IoT Button + deep sleep mode

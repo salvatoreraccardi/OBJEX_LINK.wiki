@@ -24,6 +24,8 @@
 
 # Other
 
+[Reset button?](https://github.com/salvatoreraccardi/OBJEX_LINK/wiki/Reset-button%3F)
+
 [Fast Charge Mode](https://github.com/salvatoreraccardi/OBJEX_LINK/wiki/Fast-Charge-Mode)
 
 [Power Consumption](https://github.com/salvatoreraccardi/OBJEX_LINK/wiki/Power-Consumption)
